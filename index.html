@@ -47,8 +47,8 @@ body>nav{position:fixed;top:0;left:0;right:0;z-index:200;padding:16px 52px;displ
 .nav-brand{display:flex;align-items:center;gap:14px;}
 .nav-brand-logo{height:34px;filter:brightness(0) invert(1);opacity:0.85;}
 .nav-brand-text{font-family:'Cormorant Garamond',serif;font-size:1.35rem;font-weight:600;letter-spacing:0.1em;color:var(--gold-l);}
-.nav-links{display:flex;gap:32px;list-style:none;}
-.nav-links a{color:rgba(224,219,208,0.6);text-decoration:none;font-size:0.8rem;letter-spacing:0.12em;text-transform:uppercase;transition:color .3s;}
+.nav-links{display:flex;gap:clamp(12px,1.3vw,24px);align-items:center;list-style:none;flex-shrink:0;}
+.nav-links a{white-space:nowrap;color:rgba(224,219,208,0.6);text-decoration:none;font-size:0.8rem;letter-spacing:0.12em;text-transform:uppercase;transition:color .3s;}
 .nav-links a:hover{color:var(--gold-l);}
 .nav-cta{background:var(--purple)!important;color:#fff!important;padding:9px 22px;border-radius:2px;transition:background .3s!important;}
 .nav-cta:hover{background:var(--purple-l)!important;}
@@ -268,6 +268,10 @@ footer a:hover{color:var(--gold);}
 .mobile-menu-open .nav-links li{border-bottom:1px solid rgba(255,255,255,0.06);}
 .mobile-menu-open .nav-links a{padding:18px 0;display:block;font-size:1.05rem!important;letter-spacing:0.12em;color:rgba(224,219,208,0.85)!important;border-bottom:none;}
 .mobile-menu-open .nav-links .nav-cta{background:var(--purple)!important;padding:16px 24px!important;margin-top:16px;text-align:center;display:block;border-radius:2px;font-size:0.88rem!important;}
+@media(min-width:961px) and (max-width:1199px){
+  .nav-links{display:none;}
+  .hamburger{display:flex;}
+}
 @media(max-width:960px){
   body>nav{padding:14px 22px;}
   .nav-links{display:none;}
@@ -714,7 +718,7 @@ a.mob-link:hover{
     <li><a href="#spirit">Spirit</a></li>
     <li><a href="#reviews">Training</a></li>
     <li><a href="/blog.html">Blog</a></li>
-    <li><a href="#store">The Book</a></li>
+    <li><a href="#store">Book</a></li>
     <li><a href="#author">Author</a></li>
     <li><a href="/book.html">Publishers</a></li>
     <li><a href="https://orbit-antigravity.netlify.app/" target="_blank" class="nav-cta">Open ORBIT App</a></li>
@@ -752,7 +756,7 @@ a.mob-link:hover{
     <a href="#tools"    class="mob-link">Tools</a>
     <a href="#spirit"   class="mob-link">Spirit</a>
     <a href="#reviews" class="mob-link">Training</a>
-    <a href="#store" class="mob-link">The Book</a>
+    <a href="#store" class="mob-link">Book</a>
     <a href="#author" class="mob-link">Author</a>
     <a href="/book.html" class="mob-link">Publishers</a>
     <a href="/blog.html" class="mob-link">Blog</a>
